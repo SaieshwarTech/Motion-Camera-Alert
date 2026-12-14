@@ -2,11 +2,11 @@
 
 [![Platform](https://img.shields.io/badge/platform-ESP32-blue.svg)](https://www.espressif.com/en/products/socs/esp32)
 [![Language](https://img.shields.io/badge/language-C%2B%2B%20(Arduino)-orange.svg)](https://www.arduino.cc/)
-[![Level](https://img.shields.io/badge/level-Intermediate-green.svg)](#)
+[![Level](https://img.shields.io/badge/level-Beginner-green.svg)](#)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> PIR triggers ESP32-CAM snapshot, uploads to server on intrusion.
+> ESP32 IoT security project (Arduino/C++): PIR triggers ESP32-CAM snapshot, uploads to server on intrusion
 
 An **ESP32 IoT security** project focused on intrusion detection, evidence capture.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ Intrusion detection, evidence capture.
 ```mermaid
 flowchart LR
     A[Input: PIR sensor] --> B[Controller: ESP32]
-    B --> C[Output: Image upload to Cloud]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ Motion-Camera-Alert/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Motion-Triggered Camera Security Alert · ESP32 · ESP32-CAM, PIR sensor · Intrusion detection, evidence capture. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `motion` `camera` `alert`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `intrusion-detection` `esp32-cam` `sensors` `motion` `camera` `alert`
 
 ---
 
