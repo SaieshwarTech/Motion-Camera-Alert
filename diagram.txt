@@ -1,0 +1,13 @@
+Motion-Triggered Camera Security Alert
+======================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | PIR sensor      | --> |      ESP32        | --> | Image upload ->  |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
